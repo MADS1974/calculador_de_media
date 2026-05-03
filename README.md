@@ -70,6 +70,15 @@ dart run flutter_launcher_icons
 
 └── README.md            # Documentação do projeto
 
+---
+
+## 📱 Demonstração em Vídeo
+Confira o aplicativo em funcionamento:
+
+🎥 **[CLIQUE AQUI PARA VER O VÍDEO DO APP](./media/calculador_media.mp4)**
+
+---
+
 ## 📚 Créditos
 
 Projeto acadêmico desenvolvido para a disciplina **Desenvolvimento para Android 1 – D2DM1**,   
